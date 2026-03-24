@@ -1,0 +1,24 @@
+{
+  "name": "askomdch-playwright-ts",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation framework for askomdch.com",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:smoke": "playwright test tests/smoke",
+    "test:regression": "playwright test tests/regression",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^latest",
+    "@types/node": "^latest",
+    "dotenv": "^latest"
+  }
+}

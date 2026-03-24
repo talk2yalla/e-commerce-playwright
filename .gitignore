@@ -1,0 +1,26 @@
+# Node
+node_modules/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Reports & artifacts
+/reports/
+/screenshots/
+
+# Env
+.env
+
+# Logs (optional but good)
+*.log
+
+# OS files (important for Mac)
+.DS_Store
+
+# IDE (optional)
+.vscode/
+.idea/
